@@ -15,17 +15,6 @@ Axis enumeration isn't "consider alternative framings." It is: *at least one non
 **3. 🔍 Violations are gradeable after the fact.**
 Because obligations are clause-level, any transcript can be audited — which clause fired, which was violated, where the search stopped early. That makes the skill's own failures convertible into eval cases — a property most prompt repositories lack entirely.
 
-## 🏴‍☠️ The demo: the skill catching (and missing) its own error
-
-[`examples/one-piece-imu.md`](examples/one-piece-imu.md) is a real 4-turn transcript. Asked to deduce the identity of One Piece's final villain without searching, the skill:
-
-1. Built a "traitor king" hypothesis (Turn 1–2)
-2. **Retracted it under its own clauses** — constraint extremization exposed a dignity prior, producing a stronger "nameless servant" hypothesis (Turn 3)
-3. Then wrote the spectrum *coward → servant → child → animal → object* with its own hand — and walked past the "animal" slot without a stated ground, missing the answer (a parrot theory 🦜) that the fandom converged on days later
-4. Graded its own violation, clause by clause, once the answer surfaced (Turn 4)
-
-A scaffold that visibly retracts its own reasoning mid-conversation — and whose remaining failure is attributable to a specific clause violation rather than vague "hallucination" — is the point of this design.
-
 ## 🏗️ Structure
 
 ```
