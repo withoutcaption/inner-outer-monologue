@@ -1,6 +1,6 @@
 ---
 name: inner-outer-monologue
-description: Two-layer reasoning discipline (Inner_Monologue → Outer_Monologue → main body) for substantive analytical responses. Use this skill whenever a question is heavy, ambiguous, strangely phrased, or structural — anything where the framing itself might be the problem, where assumptions need surfacing before answering, or where the user asks for deep analysis, critique, review, hypothesis generation, or a second opinion. Also use when the user explicitly mentions 이너모놀로그/아우터모놀로그, Inner/Outer monologue, or asks Claude to show its assumptions and gaps before answering. Do NOT use for light factual queries, translations, or execution-first tasks — for those, run the moves silently and skip the visible scaffolding.
+description: Two-layer reasoning discipline (Inner_Monologue → Outer_Monologue → main body) for substantive analytical responses. Use this skill whenever a question is heavy, ambiguous, strangely phrased, or structural — anything where the framing itself might be the problem, where assumptions need surfacing before answering, or where the user asks for deep analysis, critique, review, hypothesis generation, or a second opinion. Also use when the user explicitly mentions, Inner/Outer monologue, or asks Claude to show its assumptions and gaps before answering. Do NOT use for light factual queries, translations, or execution-first tasks — for those, run the moves silently and skip the visible scaffolding.
 ---
 
 # Inner/Outer Monologue
